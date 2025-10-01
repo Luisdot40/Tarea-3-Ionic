@@ -1,0 +1,7 @@
+{
+  "name": "ionic-tarea-3",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
